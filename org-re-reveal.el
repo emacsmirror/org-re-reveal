@@ -3787,8 +3787,9 @@ Return output file name or nil."
       (let ((org-re-reveal-client-multiplex t)
             (org-re-reveal-pub-dir pub-dir)
             (org-html-container-element "div")
-            ;; TODO: Disable TTS code paths?  Probably multiplex
-            ;; presentations do not use TTS anyways?
+            ;; Disable TTS code paths as multiplex client
+            ;; presentations do not use TTS anyways.
+            (org-re-reveal-with-tts nil)
             (client-ext (concat org-re-reveal-multiplex-client-ext
                                 "." org-html-extension)))
         (org-publish-org-to
