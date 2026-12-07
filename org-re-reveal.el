@@ -3779,6 +3779,8 @@ publishing directory.  Optional BACKEND may specify a derived export
 backend.
 If `org-re-reveal-client-multiplex-filter' is non-nil, use it as regular
 expression to only publish FILENAME if it matches this regular expression.
+Sets `org-re-reveal-with-tts' to nil during processing to avoid TTS
+processing for the client presentation.
 Return output file name or nil."
   (message "Publishing file %s using `org-re-reveal-publish-to-reveal-client'"
            filename)
@@ -3796,8 +3798,7 @@ Return output file name or nil."
          (or backend 're-reveal) filename client-ext plist pub-dir))
     (message "File '%s' not published (not matched by '%s')."
              filename org-re-reveal-client-multiplex-filter)
-    nil)
-  :package-version '(org-re-reveal . "2.12.0"))
+    nil))
 
 ;; Register auto-completion for speaker notes.
 (when org-re-reveal-note-key-char
