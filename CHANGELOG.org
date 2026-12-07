@@ -13,6 +13,10 @@ Older changes are summarized in subsequent sections.
 
 ** [Unreleased]
 
+** [3.41.0] - 2026-12-07
+*** Changed
+    - Skip TTS processing for multiplex client presentations
+
 ** [3.40.0] - 2026-10-09
 *** Added
     - Customizable variable ~org-re-reveal-footnotes-use-user-labels~
