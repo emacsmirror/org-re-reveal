@@ -69,14 +69,19 @@ If you are interested in /org-re-reveal/, I suggest that you take
 a look at [[https://gitlab.com/oer/emacs-reveal][emacs-reveal]], which
 embeds /org-re-reveal/, /reveal.js/, and useful
 plugins as submodules, combined with suitable Emacs configuration.
-A [[https://gitlab.com/oer/emacs-reveal-howto][Howto for the generation of reveal.js presentations (slides with audio) with emacs-reveal]]
-exists as well.
+Howtos for [[https://gitlab.com/oer/emacs-reveal-howto][the generation
+of reveal.js presentations (slides with audio) with /emacs-reveal/]]
+and for [[https://oer.gitlab.io/emacs-reveal-howto/tts-howto.html][presentations with generated audio (text-to-speech, TTS) with /emacs-reveal/]]
+exist as well.
 
 I use /emacs-reveal/ to generate Open Educational Resources (OER).
 In particular,
 macros coming with /emacs-reveal/ simplify license attribution for
-embedded figures considerably:
-[[https://oer.gitlab.io/OS/][OER presentations for a course on operating systems]]
+embedded figures considerably.  Besides, /emacs-reveal/ enables
+video-like viewing modes, where text-to-speech avoids the need to
+manually record audio explanations (and update them over time).  See
+[[https://oer.gitlab.io/oer-courses/it-systems/][OER presentations for
+a course on IT systems]] as a real-world example.
 
 ** Relationships between packages
 
