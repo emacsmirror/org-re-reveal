@@ -23,9 +23,14 @@
 #+OPTIONS: reveal_rolling_links:t reveal_keyboard:t reveal_overview:t num:nil
 #+OPTIONS: reveal_width:1400 reveal_height:1000
 #+OPTIONS: toc:1
+
+# Enable klipse, but disable scaling, which interferes.
+# (This is only necessary for presentations using klipse.  Otherwise,
+# the following three lines can be removed.)
 #+OPTIONS: reveal_klipsify_src:t
 #+REVEAL_MIN_SCALE: 1.0
 #+REVEAL_MAX_SCALE: 1.0
+
 #+REVEAL_PLUGINS: (notes search zoom)
 #+REVEAL_MARGIN: 0.1
 #+REVEAL_TRANS: cube
