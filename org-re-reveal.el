@@ -954,8 +954,8 @@ This is a list of lists.  Each list consists of
 - the name of the JavaScript file,
 - zero or more names of CSS files.
 
-Starting with version 3.6.0 or org-re-reveal, the name of the
-JavaScript file can also be a URL."
+Starting with version 3.6.0 or org-re-reveal, names of
+JavaScript files can also be URLs."
   :group 'org-export-oer-reveal
   :type '(repeat
           (list
@@ -981,8 +981,7 @@ This is a list of lists.  Each list consists of
 - the name of the JavaScript file,
 - zero or more names of CSS files.
 
-Starting with version 3.6.0 or org-re-reveal, the name of the
-JavaScript file can also be a URL."
+Names of JavaScript files can also be URLs."
   :group 'org-export-oer-reveal
   :type '(repeat
           (list
@@ -990,7 +989,7 @@ JavaScript file can also be a URL."
            (string :tag "JavaScript plugin name")
            (string :tag "JavaScript file name")
            (repeat (string :tag "CSS file name"))))
-  :package-version '(org-re-reveal . "3.0.0"))
+  :package-version '(org-re-reveal . "3.39.0"))
 
 (defcustom org-re-reveal-external-plugins nil
   "Additional third-party plugins to load with reveal.js.
